@@ -18,7 +18,7 @@ const puppeteer = require('puppeteer');
     ];
     
     for (const p of pages) {
-      const liveUrl = `https://farms.koneacademy.io/${p.hash}`;
+      const liveUrl = `https://farms.codkon.com/${p.hash}`;
       console.log(`Navigating to: ${liveUrl}`);
       try {
         await page.goto(liveUrl, { waitUntil: 'networkidle2', timeout: 60000 });

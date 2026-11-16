@@ -23,13 +23,13 @@ const Sitemap: React.FC<SitemapProps> = ({ onBack }) => {
           "@type": "ListItem",
           "position": 1,
           "name": "Kone Shop",
-          "item": "https://shop.koneacademy.io/"
+          "item": "https://shop.codkon.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Sitemap",
-          "item": "https://shop.koneacademy.io/#sitemap"
+          "item": "https://shop.codkon.com/#sitemap"
         }
       ]
     });
@@ -101,13 +101,13 @@ const Sitemap: React.FC<SitemapProps> = ({ onBack }) => {
               </div>
               <div className="shop-sitemap-list">
                 <div className="shop-sitemap-item">
-                  <a href="https://www.koneacademy.io" className="shop-sitemap-link" target="_blank" rel="noopener noreferrer">
+                  <a href="https://academy.codkon.com" className="shop-sitemap-link" target="_blank" rel="noopener noreferrer">
                     Kone Academy Main Hub <ExternalLink size={12} className="shop-external-icon" />
                   </a>
                   <p className="shop-sitemap-desc">Parent company landing page containing central index protocols and specs.</p>
                 </div>
                 <div className="shop-sitemap-item">
-                  <a href="https://www.koneacademy.io/sitemap" className="shop-sitemap-link" target="_blank" rel="noopener noreferrer">
+                  <a href="https://academy.codkon.com/sitemap" className="shop-sitemap-link" target="_blank" rel="noopener noreferrer">
                     Central Sitemap Hub <ExternalLink size={12} className="shop-external-icon" />
                   </a>
                   <p className="shop-sitemap-desc">Central link directory connecting all 11 subdomains.</p>

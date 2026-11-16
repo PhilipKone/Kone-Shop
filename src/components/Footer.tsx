@@ -3,17 +3,17 @@ export default function Footer() {
     <footer>
       <div className="container" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.25rem' }}>
         <div className="footer-ecosystem">
-          <a href="https://www.koneacademy.io">Kone Academy Home</a>
-          <a href="https://www.koneacademy.io/sitemap">Sitemap</a>
-          <a href="https://code.koneacademy.io">Kone Code</a>
-          <a href="https://lab.koneacademy.io">Kone Lab</a>
-          <a href="https://ai.koneacademy.io">Kone AI</a>
-          <a href="https://consult.koneacademy.io">Kone Consult</a>
-          <a href="https://farms.koneacademy.io">Kone Farms</a>
-          <a href="https://kids.koneacademy.io">Kone Kids</a>
-          <a href="https://shop.koneacademy.io">Kone Shop</a>
-          <a href="https://warp.koneacademy.io">Kone Warp</a>
-          <a href="https://digital.koneacademy.io">Kone Digital</a>
+          <a href="https://academy.codkon.com">Kone Academy Home</a>
+          <a href="https://academy.codkon.com/sitemap">Sitemap</a>
+          <a href="https://code.codkon.com">Kone Code</a>
+          <a href="https://lab.codkon.com">Kone Lab</a>
+          <a href="https://ai.codkon.com">Kone AI</a>
+          <a href="https://consult.codkon.com">Kone Consult</a>
+          <a href="https://farms.codkon.com">Kone Farms</a>
+          <a href="https://kids.codkon.com">Kone Kids</a>
+          <a href="https://shop.codkon.com">Kone Shop</a>
+          <a href="https://warp.codkon.com">Kone Warp</a>
+          <a href="https://digital.codkon.com">Kone Digital</a>
           <a href="#sitemap" style={{ fontWeight: 'bold', color: '#ffc700' }}>Subdomain Sitemap</a>
         </div>
 

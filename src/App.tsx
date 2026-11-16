@@ -58,7 +58,7 @@ function App() {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": product.name,
-      "image": product.image.startsWith('http') ? product.image : `https://shop.koneacademy.io${product.image}`,
+      "image": product.image.startsWith('http') ? product.image : `https://shop.codkon.com${product.image}`,
       "description": product.description || 'Professional-grade equipment designed for the Kone Academy ecosystem.',
       "brand": {
         "@type": "Brand",
@@ -69,7 +69,7 @@ function App() {
         "priceCurrency": "GHS",
         "price": product.price,
         "availability": "https://schema.org/InStock",
-        "url": `https://shop.koneacademy.io/#/product/${product.id}`,
+        "url": `https://shop.codkon.com/#/product/${product.id}`,
         "hasMerchantReturnPolicy": {
           "@type": "MerchantReturnPolicy",
           "applicableCountry": "GH",

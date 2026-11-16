@@ -10,7 +10,7 @@ const puppeteer = require('puppeteer');
     const page = await browser.newPage();
     await page.setViewport({ width: 1280, height: 960 });
     
-    const liveUrl = 'https://shop.koneacademy.io/';
+    const liveUrl = 'https://shop.codkon.com/';
     console.log(`Navigating to live site: ${liveUrl}`);
     await page.goto(liveUrl, { waitUntil: 'networkidle2', timeout: 60000 });
     

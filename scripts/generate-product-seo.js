@@ -42,7 +42,7 @@ console.log(`\n🚀 Generating individual product SEO & Open Graph preview pages
 
 const sitemapUrls = [
   {
-    loc: 'https://shop.koneacademy.io/',
+    loc: 'https://shop.codkon.com/',
     priority: '1.0',
     changefreq: 'daily'
   }
@@ -50,7 +50,7 @@ const sitemapUrls = [
 
 for (const product of allProducts) {
   let html = template;
-  const canonicalUrl = `https://shop.koneacademy.io/product/${product.id}/`;
+  const canonicalUrl = `https://shop.codkon.com/product/${product.id}/`;
 
   // Determine absolute image URL for Open Graph & Twitter cards (WhatsApp, X, Facebook, LinkedIn, iMessage)
   let ogImageUrl = product.image;
@@ -60,9 +60,9 @@ for (const product of allProducts) {
     
     // Prefer PNG if available for maximum WhatsApp / Open Graph compatibility, else WebP
     if (fs.existsSync(pngPath)) {
-      ogImageUrl = `https://shop.koneacademy.io/products/${baseName}.png`;
+      ogImageUrl = `https://shop.codkon.com/products/${baseName}.png`;
     } else {
-      ogImageUrl = `https://shop.koneacademy.io${product.image}`;
+      ogImageUrl = `https://shop.codkon.com${product.image}`;
     }
   }
 
@@ -135,7 +135,7 @@ for (const product of allProducts) {
       "seller": {
         "@type": "Organization",
         "name": "Kone Shop",
-        "url": "https://shop.koneacademy.io/"
+        "url": "https://shop.codkon.com/"
       }
     }
   };
